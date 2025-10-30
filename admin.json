@@ -1,0 +1,27 @@
+{
+	"admins":	[{
+			"id":	1,
+			"nama":	"Andhika Machri Maulana",
+			"username":	"Andhika",
+			"password":	"12345",
+			"role":	"Kasir Utama",
+			"email":	"Ndyx@tokomaju.com",
+			"no_hp":	"081234567890"
+		}, {
+			"id":	2,
+			"nama":	"Bungamas Ghania Manaf",
+			"username":	"bunga",
+			"password":	"Mybunga",
+			"role":	"supervisor",
+			"email":	"unga@tokomaju.com",
+			"no_hp":	"081298765432"
+		}, {
+			"id":	3,
+			"nama":	"Budi Santoso",
+			"username":	"budi",
+			"password":	"kasirbudi",
+			"role":	"kasir",
+			"email":	"budi@tokomaju.com",
+			"no_hp":	"081212341234"
+		}]
+}

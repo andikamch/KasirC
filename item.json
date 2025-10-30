@@ -1,0 +1,63 @@
+{
+	"items":	[{
+			"id":	"BRG001",
+			"name":	"Air Mineral Botol 600ml",
+			"category":	"Minuman",
+			"price":	3500,
+			"stock":	98
+		}, {
+			"id":	"BRG002",
+			"name":	"Roti Tawar",
+			"category":	"Makanan",
+			"price":	12000,
+			"stock":	30
+		}, {
+			"id":	"BRG003",
+			"name":	"Mi Instan Goreng",
+			"category":	"Makanan",
+			"price":	3500,
+			"stock":	190
+		}, {
+			"id":	"BRG004",
+			"name":	"Kopi Sachet",
+			"category":	"Minuman",
+			"price":	2500,
+			"stock":	119
+		}, {
+			"id":	"BRG005",
+			"name":	"Sabun Mandi Cair 250ml",
+			"category":	"Kebutuhan Rumah",
+			"price":	15000,
+			"stock":	60
+		}, {
+			"id":	"BRG006",
+			"name":	"Shampoo 200ml",
+			"category":	"Kebutuhan Rumah",
+			"price":	18000,
+			"stock":	37
+		}, {
+			"id":	"BRG007",
+			"name":	"Tisu Gulung",
+			"category":	"Kebutuhan Rumah",
+			"price":	9000,
+			"stock":	75
+		}, {
+			"id":	"BRG008",
+			"name":	"Sikat Gigi",
+			"category":	"Kebutuhan Rumah",
+			"price":	7000,
+			"stock":	100
+		}, {
+			"id":	"BRG009",
+			"name":	"Minyak Goreng 1L",
+			"category":	"Bahan Pokok",
+			"price":	17000,
+			"stock":	80
+		}, {
+			"id":	"BRG010",
+			"name":	"Gula Pasir 1kg",
+			"category":	"Bahan Pokok",
+			"price":	14000,
+			"stock":	86
+		}]
+}
